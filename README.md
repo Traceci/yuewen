@@ -4,7 +4,6 @@
 
 <p align="center">
   <img alt="Version" src="https://img.shields.io/badge/version-0.1.0-orange">
-  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Docker" src="https://img.shields.io/badge/docker-traceci%2Fyuewen-2496ED?logo=docker&logoColor=white">
 </p>
 
@@ -83,4 +82,4 @@ docker compose up -d
 
 ## 许可
 
-[GPL-3.0](LICENSE)
+本项目不开源。版权所有，保留所有权利。
