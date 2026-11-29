@@ -1,0 +1,16 @@
+# 悦纹 GitHub 仓库只放项目主页文件，不放源码与构建产物
+app/
+static/
+e2e/
+e2e_*.py
+shots/
+mockup*.html
+*_clean/
+*.zip
+__pycache__/
+*.pyc
+*.pyo
+config.yaml
+data/
+music/
+.DS_Store
